@@ -71,3 +71,22 @@ For every source, record:
    - Title: The Yields of the Hiroshima and Nagasaki Explosions
    - URL: https://www.osti.gov/manhattan-project-history/publications/LANLHiroshimaNagasakiYields.pdf
    - Use: Historical yield estimates and scientific uncertainty.
+## Verified Historical Nuclear Data
+
+### Hiroshima and Nagasaki
+
+**Primary source:** Radiation Effects Research Foundation (RERF)
+
+**Publication:** DS02 Chapter 1 – Bomb Parameters (2005)
+
+**Authors:** Kerr et al.
+
+**Data used:**
+- Hiroshima: estimated explosive yield of 16 kilotons TNT (±2 kt).
+- Nagasaki: estimated explosive yield of 21 kilotons TNT (±2 kt).
+
+**Scientific use:** These estimates provide the historical reference values for the comparison of nuclear explosive yields in this project.
+
+**Source URL:** https://www.rerf.or.jp/uploads/2017/09/briefdescript_e.pdf
+
+**Data integrity note:** Historical yield estimates are kept separate from fictional film measurements. Visual characteristics of Godzilla's atomic breath cannot be used to calculate an actual nuclear explosive yield.

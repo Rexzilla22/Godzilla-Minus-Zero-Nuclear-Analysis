@@ -1,3 +1,3 @@
 event,location,year,explosive_yield_kt,thermal_effects,blast_effects,radiation_effects,source_author,source_publication,source_year,uncertainty
-Hiroshima,Hiroshima Japan,1945,16,Intense thermal radiation - fires and burns,Severe blast pressure and structural destruction,Gamma and neutron radiation - residual effects documented,RERF,DS02 Chapter 1 Bomb Parameters,2005,Approximately +/- 2 kt
-Nagasaki,Nagasaki Japan,1945,21,Intense thermal radiation - fires and burns,Severe blast pressure and structural destruction,Gamma and neutron radiation - residual effects documented,RERF,DS02 Chapter 1 Bomb Parameters,2005,Approximately +/- 2 kt
+Hiroshima,Hiroshima Japan,1945,16,Intense thermal radiation - fires and burns,Severe blast pressure and structural destruction,Gamma and neutron radiation - residual effects documented,Kerr et al.,"DS02 Chapter 1: Bomb Parameters, Table 4",2005,Approximately +/- 2 kt
+Nagasaki,Nagasaki Japan,1945,21,Intense thermal radiation - fires and burns,Severe blast pressure and structural destruction,Gamma and neutron radiation - residual effects documented,Kerr et al.,"DS02 Chapter 1: Bomb Parameters, Table 4",2005,Approximately +/- 2 kt
